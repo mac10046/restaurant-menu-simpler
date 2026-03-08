@@ -1,0 +1,83 @@
+{
+  "restName": "Rangoli Restaurant",
+  "description": "Authentic Indian Cuisine",
+  "logo": {
+    "url": "/logo.png",
+    "alt": "Rangoli Logo"
+  },
+  "coverImage": {
+    "url": "/cover.jpg",
+    "alt": "Restaurant Cover"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Appetizers",
+      "icon": "🥘",
+      "description": "Start your meal with our delicious starters",
+      "items": [
+        {
+          "id": 101,
+          "name": "Samosa",
+          "description": "Crispy pastry filled with spiced potatoes and peas",
+          "price": 120,
+          "image": "/dishes/samosa.jpg",
+          "vegetarian": true,
+          "spicy": true
+        },
+        {
+          "id": 102,
+          "name": "Onion Bhajiya",
+          "description": "Golden fried onion fritters with gram flour batter",
+          "price": 100,
+          "image": "/dishes/bhajiya.jpg",
+          "vegetarian": true,
+          "spicy": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Main Course",
+      "icon": "🍛",
+      "description": "Our signature curries and rice dishes",
+      "items": [
+        {
+          "id": 201,
+          "name": "Butter Chicken",
+          "description": "Tender chicken in a creamy tomato-based sauce",
+          "price": 350,
+          "image": "/dishes/butter-chicken.jpg",
+          "vegetarian": false,
+          "spicy": false
+        },
+        {
+          "id": 202,
+          "name": "Paneer Tikka Masala",
+          "description": "Cottage cheese cubes in aromatic gravy",
+          "price": 320,
+          "image": "/dishes/paneer-tikka.jpg",
+          "vegetarian": true,
+          "spicy": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Breads",
+      "icon": "🥖",
+      "description": "Fresh bread baked in our tandoor",
+      "items": [
+        {
+          "id": 301,
+          "name": "Naan",
+          "description": "Soft leavened bread",
+          "price": 40,
+          "image": "/dishes/naan.jpg",
+          "vegetarian": true,
+          "spicy": false
+        }
+      ]
+    }
+  ]
+}

@@ -148,3 +148,10 @@ netlify deploy --prod
 ## License
 
 MIT License - feel free to use this for your restaurant
+
+
+## RoadMap
+
+ - Make Image heavy menu and non image menu versions
+ - Add WhatsApp - Confirm Order feature
+ - Make a localhost JSON file Editor for Managing Menu Items and Cover Page Contents - copy the JSON in menuData.json and deploy for making the changes live.
